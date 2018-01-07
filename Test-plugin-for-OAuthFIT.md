@@ -5,5 +5,5 @@ OAuthbasedUserManager je upravená výchozí FilebasedUserManager o metody addUs
 
 Přidané přihlašovací údaje ukládá do config2.yaml (uložen v ~/.octoprint/), abych měl jistotu, že se dá pracovat s údaji i jinak než s původním config.yaml. To bylo zároveň hlavní prací této dílčí části. Heslo se díky tomuto testu ukládá pouze v textové formě namísto původního hashování, jinak by mělo přihlašování pracovat stejně.
 
-### Poznatek.
+### Poznatek
 Z API se člověň přihlašuje pomocí metody login z [src/server/api/init](https://github.com/foosel/OctoPrint/blob/777c02135eeb256437081dfd81d1e0596b45ff4f/src/octoprint/server/api/__init__.py), která využívá právě UserManager, který jsem pomocí hooku vytvořil.
