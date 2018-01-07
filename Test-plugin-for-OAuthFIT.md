@@ -1,4 +1,4 @@
-# User_Factory_hook
+## User_Factory_hook
 Plugin si v [__init__.py](https://github.com/Hanyman8/OctoPrint-OAuthFIT/blob/master/octoprint_oauthfit/__init__.py) zavolá user factory hook, který vrátí instanci třídy [OAuthbasedUserManager](https://github.com/Hanyman8/OctoPrint-OAuthFIT/blob/master/octoprint_oauthfit/oauth_user_manager.py), která dědí ze třídy [UserManager](https://github.com/foosel/OctoPrint/blob/77753ca02602d3a798d6b0a22535e6fd69ff448a/src/octoprint/users.py).
 
 OAuthbasedUserManager je upravená výchozí FilebasedUserManager o metody addUser, a přidané a upravené metody z UserManager o login_user a check_password. 
